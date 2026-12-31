@@ -102,15 +102,11 @@
     padding: 2.25rem 2.5rem;
     margin-top: 1.5rem;
   }
+  header.intro { margin-top: 2.5rem; padding: 0; overflow: hidden; }
   .banner {
     display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: center 35%; filter: saturate(0.85);
-    margin-top: 2.5rem; border-radius: 14px; box-shadow: 0 1px 3px rgba(60, 45, 20, 0.03);
   }
-  .banner + header.intro { margin-top: 1.25rem; }
-  header.intro {
-    margin-top: 2.5rem; padding: 2.5rem;
-    display: flex; align-items: center; gap: 2.25rem;
-  }
+  .intro-main { display: flex; align-items: center; gap: 2.25rem; padding: 2.5rem; }
   .photo {
     width: 150px; height: 150px; flex-shrink: 0;
     border-radius: 50%; object-fit: cover; object-position: center 25%;
@@ -343,15 +339,15 @@
   footer .land-ack p { margin: 0 0 0.75em; text-align: justify; hyphens: auto; }
 
   @media (max-width: 640px) {
-    .banner { aspect-ratio: 2 / 1; margin-top: 1.25rem; border-radius: 12px; }
-    .banner + header.intro { margin-top: 1rem; }
+    .banner { aspect-ratio: 2 / 1; }
     html { font-size: 14.5px; }
     body { font-size: 14.5px; }
     .role { font-size: 13.5px; }
     h1 { font-size: 2.05rem; }
     header.intro, section { padding: 1.5rem 1.25rem; border-radius: 12px; margin-top: 1rem; }
     footer .land-ack { padding: 0 1.25rem; }
-    header.intro { margin-top: 1.25rem; padding-top: 1.75rem; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+    header.intro { margin-top: 1.25rem; padding: 0; }
+    .intro-main { padding: 1.75rem 1.25rem 1.5rem; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
     .photo { width: 112px; height: 112px; }
     .nav-name { display: none; }
     .nav-links { gap: 1rem; font-size: 0.92rem; flex: 1; justify-content: space-between; flex-wrap: nowrap; }
@@ -388,17 +384,19 @@
 </nav>
 
 <main>
-  <img class="banner" src="https://images.unsplash.com/photo-1503022651232-aa1b2a1503a3?q=80&amp;w=3348&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="Aerial view of waves breaking on a rocky shore beside an ocean pool" width="3348" height="2509">
   <header class="intro">
-    <img class="photo" src="images/profile.jpg?v=2026-11-17b" alt="Kevin C. K. Ma">
-    <div>
-      <h1>Kevin <span class="initials">C. K.</span> Ma <a class="cred" href="research/">PhD</a></h1>
-      <p class="role"><strong>Marine Ecologist</strong> · Postdoc · He/him<br>Biodiversity Research Centre · University of British Columbia</p>
-      <div class="links">
-        <a href="kckm_cv.pdf?v=2026-12-25b" target="_blank" rel="noopener">CV (pdf)</a>
-        <a href="https://scholar.google.com/citations?hl=en&amp;user=1VgV6HAAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="https://www.researchgate.net/profile/Kevin_Ma2" target="_blank" rel="noopener">ResearchGate</a>
-        <a href="https://orcid.org/0000-0003-1678-077X" target="_blank" rel="noopener">ORCID</a>
+    <img class="banner" src="https://images.unsplash.com/photo-1503022651232-aa1b2a1503a3?q=80&amp;w=3348&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="Aerial view of waves breaking on a rocky shore beside an ocean pool" width="3348" height="2509">
+    <div class="intro-main">
+      <img class="photo" src="images/profile.jpg?v=2026-11-17b" alt="Kevin C. K. Ma">
+      <div>
+        <h1>Kevin <span class="initials">C. K.</span> Ma <a class="cred" href="research/">PhD</a></h1>
+        <p class="role"><strong>Marine Ecologist</strong> · Postdoc · He/him<br>Biodiversity Research Centre · University of British Columbia</p>
+        <div class="links">
+          <a href="kckm_cv.pdf?v=2026-12-25b" target="_blank" rel="noopener">CV (pdf)</a>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=1VgV6HAAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Kevin_Ma2" target="_blank" rel="noopener">ResearchGate</a>
+          <a href="https://orcid.org/0000-0003-1678-077X" target="_blank" rel="noopener">ORCID</a>
+        </div>
       </div>
     </div>
   </header>
