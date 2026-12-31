@@ -102,6 +102,11 @@
     padding: 2.25rem 2.5rem;
     margin-top: 1.5rem;
   }
+  .banner {
+    display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: center 55%;
+    margin-top: 2.5rem; border-radius: 14px; box-shadow: 0 1px 3px rgba(60, 45, 20, 0.03);
+  }
+  .banner + header.intro { margin-top: 1.25rem; }
   header.intro {
     margin-top: 2.5rem; padding: 2.5rem;
     display: flex; align-items: center; gap: 2.25rem;
@@ -338,6 +343,8 @@
   footer .land-ack p { margin: 0 0 0.75em; text-align: justify; hyphens: auto; }
 
   @media (max-width: 640px) {
+    .banner { aspect-ratio: 2 / 1; margin-top: 1.25rem; border-radius: 12px; }
+    .banner + header.intro { margin-top: 1rem; }
     html { font-size: 14.5px; }
     body { font-size: 14.5px; }
     .role { font-size: 13.5px; }
@@ -381,6 +388,7 @@
 </nav>
 
 <main>
+  <img class="banner" src="images/banner.jpg?v=2026-12-30" alt="Aerial view of waves breaking on a rocky shore beside an ocean pool" width="3348" height="2509">
   <header class="intro">
     <img class="photo" src="images/profile.jpg?v=2026-11-17b" alt="Kevin C. K. Ma">
     <div>
